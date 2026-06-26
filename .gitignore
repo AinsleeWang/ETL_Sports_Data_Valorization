@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Data — never commit real or "anonymized" exports
+*.xlsx
+*.xls
+*.csv
+*.json
+sample_data/*
+!sample_data/schema_example.csv
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
